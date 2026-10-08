@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Maple Street Bakery</title>
+</head>
+<body>
+<header>
+    <nav>
+        <ul><li><a href="about.html">About</a></li></ul>
+    </nav>
+</header>
+        <main>
+        <h1>Maple Street Bakery & Café</h1>
+        </main>
+        <article>
+        <h2>Catering Request</h2>
+        <section>
+            <h3>Please fill out this form</h3>
+        <form action="/submit" method="POST">
+            <fieldset>
+               <legend>Catering Inquiry Form</legend>
+                <label for="username">Name:</label>
+                <input type="text" id="username" name="username" required>
+                <label for="number">Phone number:</label>
+                <input type="tel" id="number" name="number" required>
+                <label for="email">Email address:</label>
+                <input type="text" id="email" name="email">
+                <label for="address">Catering address:</label>
+                <input type="text" id="address" name="address" required>
+                <button type="submit">Submit Request</button>
+                <label for="comments">Custom catering requests:</label>
+                <textarea id="comments" rows="2" name="comments"></textarea>
+
+            </fieldset>
+        </form>
+        </section>
+        </article>
+    <figure>
+        <img src=images/croissants.jpg alt = "Freshly baked croissants" width = "200" height = "150">
+        <figcaption>Freshly baked croissants</figcaption>
+    </figure>
+    <figure>
+        <img src=images/logo.jpg alt = "Our logo" width = "200" height = "100">
+        <figcaption>Our logo</figcaption>
+    </figure>
+    <footer>
+        <p>© 2026 Maple Street Bakery & Café</p>
+    </footer>
+</body>
+</html>
