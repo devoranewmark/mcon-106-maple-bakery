@@ -1,18 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="css/styles.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Welcome to Maple Street Bakery</title>
 </head>
 <body>
 <header>
+    <div class = "navigation">
     <nav>
         <ul><li><a href="about.html">About</a></li></ul>
     </nav>
+    </div>
 </header>
         <main>
         <h1>Maple Street Bakery & Café</h1>
+        <h2 class = "menu">Our Menu</h2>
+            <div class="cards">
+                <div class="card">Waffles</div>
+                <div class="card">Cookies</div>
+                <div class="card">Muffins</div>
+            </div>
         </main>
         <article>
         <h2>Catering Request</h2>
@@ -29,10 +38,9 @@
                 <input type="text" id="email" name="email">
                 <label for="address">Catering address:</label>
                 <input type="text" id="address" name="address" required>
-                <button type="submit">Submit Request</button>
                 <label for="comments">Custom catering requests:</label>
                 <textarea id="comments" rows="2" name="comments"></textarea>
-
+                <button class="btn">Submit Request</button>
             </fieldset>
         </form>
         </section>
