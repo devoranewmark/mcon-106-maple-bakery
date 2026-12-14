@@ -37,8 +37,6 @@ async function loadUsers(){
         chefs.textContent = "We're having trouble loading our chef roster right now. Please check back soon!";
     }
 }
-
-
 function render(users) {
     document.getElementById("chefs-list").innerHTML = users
         .map((u) => `<li>${u.name} — ${u.role}</li>`)
